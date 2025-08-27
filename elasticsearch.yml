@@ -1,0 +1,16 @@
+# config/elasticsearch/elasticsearch.yml
+cluster.name: "elk-cluster"
+network.host: 0.0.0.0
+http.port: 9200
+discovery.type: single-node
+
+# Disable security for local development
+xpack.security.enabled: false
+xpack.security.enrollment.enabled: false
+
+# Memory settings
+bootstrap.memory_lock: true
+
+# Path settings
+path.data: /usr/share/elasticsearch/data
+path.logs: /usr/share/elasticsearch/logs
